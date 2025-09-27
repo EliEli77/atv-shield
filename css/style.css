@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+:root {
+  font-size: clamp(0.7rem, 0.5rem + 0.5vw, 4rem);
+  --principal-color: #03045e;
+  --secondary-color: #0088ff;
+  --bg-color: #f7f8fd;
+ /* font-family: "Ubuntu", sans-serif; */
+  font-family: "Poppins", sans-serif;
+}
+
+a  {
+    color: var(--principal-color);
+}
+
+/* ====== Header ===== */
+
+header {
+    background-color: var(--bg-color);
+    padding: 2vw 15vw 2vw 15vw;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+header nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+header nav ul li a.btn {
+    background-color: var(--principal-color);
+    color: white;
+    padding: 11px 35px 11px 35px;
+    border-radius: 5px;
+} 
+
+/* ====== Bannner ===== */
+
+section.banner {
+    background-color: var(--bg-color);
+    padding: 2vw 15vw 2vw 15vw;
+    display: flex;
+}
+
+section.banner h2 {
+    color: var(--principal-color);
+    font-size: 2.3rem;
+    font-weight: 600;
+    font-family: "Ubuntu", sans-serif;
+}
+
+section.banner p {
+    color: #03045E80;
+    margin: 2.5vw 0 15px 0;
+}
+
+section.banner p button {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 11px 35px 11px 35px;
+    border-radius: 5px;
+
+}
+
+section.banner div.text {
+    padding: 0 15vw 0 0;
+    margin: 0 0 0 5vw;
+}
+
+section.banner div.image {
+    width: 45vw;
+}
+
+/* ========= services =========== */
+
+section.service {
+    background-color: #fbfbfb;
+    padding: 2vw 15vw 2vw 15vw;
+    text-align: center;
+}
+
+section.service h2 {
+    color: var(--principal-color);
+    font-size: 2rem;
+    font-weight: 600;
+    font-family: "Ubuntu", sans-serif;
+
+}
+
+section.service ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+section.service ul li {
+    width: 30%;
+   
+
+}
+
+section.service ul li span {
+    color: var(--secondary-color);
+    background-color: #f6f6f6;
+    /*padding: 15px 30px 15px 30px;*/ 
+    font-size: 2rem;
+    margin: 2vw 0 0 0;
+    border-radius: 10px;
+}
+
+section.service h3 {
+    font-size: 1.3rem;
+    color: var(--principal-color);
+    font-weight: 600;
+    margin: 2vw 0 2vw 0;
+}
+
+section.service ul li p {
+    color: #7E7fac;
+    width: 400;
+    font-size: 16px;
+
+}
